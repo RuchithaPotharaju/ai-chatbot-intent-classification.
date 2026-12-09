@@ -1,0 +1,18 @@
+{
+  "greeting": {"patterns": ["hello", "hi there", "hey", "good morning", "good evening", "hi", "hello bot", "hey there", "greetings", "good afternoon"],
+               "responses": ["Hello! How can I help you today?"]},
+  "goodbye": {"patterns": ["bye", "goodbye", "see you later", "talk to you soon", "i am leaving now", "see you", "catch you later", "bye bye", "have a nice day", "i have to go"],
+              "responses": ["Goodbye! Have a great day."]},
+  "thanks": {"patterns": ["thanks", "thank you", "thanks a lot", "that was helpful", "many thanks", "thank you so much", "appreciate your help", "great thanks", "thanks for the help", "cheers"],
+             "responses": ["You're welcome!"]},
+  "admission": {"patterns": ["how do i apply for admission", "what is the admission process", "when do admissions open", "how can i join the college", "admission requirements", "how to get admitted", "what documents are needed for admission", "last date to apply", "how do i register for the course", "tell me about admissions"],
+                "responses": ["Admissions: fill in the online application form and upload your documents. (Edit this reply with your real details.)"]},
+  "fees": {"patterns": ["what is the fee structure", "how much is the tuition", "how much do i have to pay", "course fees", "what are the fees", "how to pay fees", "is there a scholarship", "fee payment last date", "cost of the program", "tell me about the fees"],
+           "responses": ["Fees: please check the fee structure on the college portal. (Edit this reply with your real details.)"]},
+  "timetable": {"patterns": ["what is the class schedule", "show me the timetable", "when are the classes", "what time does class start", "exam timetable", "when is my next lecture", "class timings", "when do exams begin", "schedule for this week", "tell me the timetable"],
+                "responses": ["Timetable: the weekly schedule is published on the notice board. (Edit this reply.)"]},
+  "library": {"patterns": ["what are the library timings", "how do i borrow a book", "when does the library open", "library rules", "can i renew a book", "where is the library", "how many books can i issue", "library membership", "is the library open on sunday", "tell me about the library"],
+              "responses": ["Library: open on working days. Bring your ID card to borrow books. (Edit this reply.)"]},
+  "hostel": {"patterns": ["is hostel available", "hostel fees", "how do i apply for a hostel room", "hostel facilities", "can i stay in the hostel", "what are the hostel rules", "hostel timings", "is there accommodation", "room allotment in hostel", "tell me about the hostel"],
+             "responses": ["Hostel: apply through the warden's office. (Edit this reply.)"]}
+}

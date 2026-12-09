@@ -1,0 +1,17 @@
+text,expected_intent
+hey how are you,greeting
+good morning bot,greeting
+see you tomorrow,goodbye
+okay i am going now bye,goodbye
+thanks for your help,thanks
+thank you very much,thanks
+how can i apply to the college,admission
+what are the admission documents,admission
+how much are the tuition fees,fees
+where do i pay the fee,fees
+what are the class timings,timetable
+when is the exam schedule,timetable
+what time does the library open,library
+can i borrow a book from the library,library
+do you have hostel rooms,hostel
+what are the hostel facilities,hostel
